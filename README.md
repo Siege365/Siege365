@@ -9,7 +9,7 @@
 
 - 📫 How to reach me **nkmerka.work@gmail.com**
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect with me: https://www.linkedin.com/in/nathaniel-keene-merka-b6b63336a/</h3>
 <p align="left">
 </p>
 
